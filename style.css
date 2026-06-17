@@ -1,0 +1,193 @@
+/* CSS Basic Setup Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    padding-bottom: 120px; /* Gives padding so fixed cookie box doesn't overlap cards */
+}
+
+/* Navbar Top Wrapper */
+.navbar {
+    background-color: #9fc5f8;
+    padding: 22px 0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; /* Pushes brand to left edge, links to right */
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 2.3rem;
+}
+
+.city-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.city-links a:hover {
+    text-decoration: underline;
+}
+
+/* Page Core Dimensions */
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* City Area Row ("San Jose" and selector) */
+.city-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Separates title from settings dropdown */
+    align-items: flex-end; /* Snaps dropdown baseline flat with the text line */
+    border-bottom: 3px solid #333333;
+    padding-bottom: 12px;
+    margin-bottom: 35px;
+}
+
+.city-header h2 {
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.temp-toggle {
+    font-size: 1.1rem;
+}
+
+.temp-toggle select {
+    font-size: 1.1rem;
+    padding: 2px 5px;
+    border: 2px solid #333333;
+    font-weight: bold;
+    outline: none;
+}
+
+/* Columns / Weather Cards Parent Wrapper */
+.forecast-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Spreads out columns filling all width */
+    gap: 20px; /* Distinct empty spacing layout gutter between cards */
+}
+
+.weather-card {
+    background-color: #f2f2f2;
+    flex: 1; /* Key rule: forces all 4 elements to split the space perfectly evenly */
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 4px;
+}
+
+.weather-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.weather-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    padding: 10px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.desc {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.temps {
+    font-size: 1.4rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.high {
+    color: #cc0000;
+}
+
+.low {
+    color: #0066cc;
+}
+
+/* Cookie Policy Layout Position Overlay Box */
+.cookie-policy {
+    position: fixed;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    max-width: 960px; /* Stretches alongside main row wrapper */
+    margin: 0 auto;
+    background-color: #f2f2f2;
+    border: 3px solid #333333;
+    padding: 18px 25px;
+    z-index: 1000;
+}
+
+.cookie-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.cookie-icon {
+    width: 55px;
+    height: 55px;
+}
+
+.cookie-text {
+    flex: 1;
+}
+
+.cookie-text h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.cookie-text p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.cookie-text a {
+    color: #0066cc;
+}
+
+.cookie-btn {
+    background-color: #9fc5f8;
+    border: 2px solid #333333;
+    padding: 8px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px #333333;
+}
+
+.cookie-btn:active {
+    box-shadow: 0px 0px 0px #333333;
+    transform: translate(2px, 2px);
+}
